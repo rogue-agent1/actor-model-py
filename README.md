@@ -1,0 +1,1 @@
+# actor-model-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 actor_model.py\n```\n
